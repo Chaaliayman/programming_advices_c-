@@ -124,7 +124,7 @@ void printTableOfResult(int number, counter score)
 {
     cout<<"\t\t\t________________________________________________________\n";
     cout<<"\t\t\t\t\t+++ G a m e  O v e r +++ \n";
-    cout<<"\n \t\t\t________________________________________________________\n";
+    cout<<"\t\t\t________________________________________________________\n";
     cout<<"\n\t\t\t__________________________[Game Results]____________________\n";
     cout<<"\t\t       Game Rounds        : "<<number<<endl;
     cout<<"\t\t       Player win times   :  "<<score.playerWin <<endl;
@@ -137,7 +137,7 @@ void printTableOfResult(int number, counter score)
     else
         cout << "\t\t\tDraw\n";
 
-    cout<<"\n\t\t\t________________________________________________________\n";
+    cout<<"\t\t\t________________________________________________________\n";
 }
 
 bool askuseragin()
