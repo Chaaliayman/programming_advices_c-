@@ -1,15 +1,5 @@
-# 🧮 Math Quiz Game (C++)
- 
 <div align="center">
 ```
- __  __       _   _        ___        _
-|  \/  | __ _| |_| |__    / _ \ _   _(_)____
-| |\/| |/ _` | __| '_ \  | | | | | | | |_  /
-| |  | | (_| | |_| | | | | |_| | |_| | |/ /
-|_|  |_|\__,_|\__|_| |_|  \__\_\\__,_|_/___|
-```
- 
-</div>
 A fun console-based math quiz game written in C++. Pick how many questions you want,
 choose a difficulty level and an operation type, then test your mental math skills.
 Your final result is shown at the end with a full summary.
@@ -26,10 +16,10 @@ And at the end:
  
 ```
 			_____________________________________________________
-					Final result is PASS :-)
+			Final result is PASS :-)
 			_____________________________________________________
 			number of Questions :3
- 			Questions LeveL :Medium
+			Questions LeveL :Medium
 			Optype :mix
 			Number of Right :2
 			Number of wronng :1
