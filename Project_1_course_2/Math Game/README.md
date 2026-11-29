@@ -1,15 +1,17 @@
 # 🧮 Math Quiz Game (C++)
-
-A fun console-based math quiz game written in C++. Pick how many questions you want, choose a difficulty level and an operation type, then test your mental math skills. Your final result is shown at the end with a full summary.
+<div align="center">
 
 ```
-Questions[1/5]
- 347
-*
- 82
-______
+ __  __       _   _        ___        _
+|  \/  | __ _| |_| |__    / _ \ _   _(_)____
+| |\/| |/ _` | __| '_ \  | | | | | | | |_  /
+| |  | | (_| | |_| | | | | |_| | |_| | |/ /
+|_|  |_|\__,_|\__|_| |_|  \__\_\\__,_|_/___|
 ```
-
+<p>
+A fun console-based math quiz game written in C++. Pick how many questions you want, 
+choose a difficulty level and an operation type, then test your mental math skills. 
+ Your final result is shown at the end with a full summary.</p> 
 ## ✨ Features
 
 - 🎯 **Custom number of questions**: you decide how long the game is
