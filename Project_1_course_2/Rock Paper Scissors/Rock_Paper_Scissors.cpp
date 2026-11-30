@@ -17,6 +17,7 @@ struct counter{
     short draw   = 0;
 
 };
+
 short readuser()
 {
     short number;
@@ -29,6 +30,7 @@ short readuser()
 
     return number;
 }
+
 Suggested numberread()
 {
     short choice;
@@ -38,10 +40,12 @@ Suggested numberread()
     }while(choice < 1 || choice > 3);
     return (Suggested)choice;
 }
+
 Suggested roundnmber()
 {
     return (Suggested)(rand() % 3 + 1);
 }
+
 GameResult check_winner(Suggested computer, Suggested user)
 {
     if(user == paper && computer == rock 
@@ -56,6 +60,7 @@ GameResult check_winner(Suggested computer, Suggested user)
     }
         return   GameResult::TOSS;
 }
+
 string getChoiceName(Suggested user)
 {
     switch(user)
@@ -70,6 +75,7 @@ string getChoiceName(Suggested user)
             return "unknown";  
     }
 }
+
 void counterwiandtiandto(counter &cou ,Suggested computer, Suggested user)
 {
     short result = check_winner(computer,user);
@@ -86,6 +92,7 @@ void counterwiandtiandto(counter &cou ,Suggested computer, Suggested user)
       
     }
 }
+
 void colorscreen(GameResult  result)
 {
     if(result == GameResult::WINNER)
@@ -100,6 +107,7 @@ void colorscreen(GameResult  result)
         system("color 0C");
     }
 }
+
 void reseltscrenn(counter &score , int round){
     for(int i = 0 ; i < round;i++)
     {
@@ -120,6 +128,7 @@ void reseltscrenn(counter &score , int round){
     cout<<"\n________________________________________________________\n";
     }
 }
+
 void printTableOfResult(int number, counter score)
 {
     cout<<"\t\t\t________________________________________________________\n";
@@ -154,6 +163,7 @@ void startgame()
     reseltscrenn(score, number);
     printTableOfResult(number, score);
 }
+
 int main()
 {
     srand((unsigned)time(NULL));
