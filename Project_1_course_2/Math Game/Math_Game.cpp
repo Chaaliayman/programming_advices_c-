@@ -92,6 +92,7 @@ int calculate(int a , int b , char op)
             return 0;
     }
 }
+
 void printQuestionResult(answer &result, int userAnswer, int correctAnswer)
 {
     if(userAnswer == correctAnswer)
@@ -108,6 +109,7 @@ void printQuestionResult(answer &result, int userAnswer, int correctAnswer)
         system("color 4F");
     }
 }
+
 string levelName(level lev)
 {
     switch(lev)
@@ -122,6 +124,7 @@ string levelName(level lev)
             return "mix";
     }
 }
+
 string opName(Operators oper)
 {
     switch(oper)
