@@ -55,4 +55,5 @@ int main()
 
     printMatrix(arr,3,3);
     PrinteachRowsum(arr,3,3);
+    return 0;
 }
