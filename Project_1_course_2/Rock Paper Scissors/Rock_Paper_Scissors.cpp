@@ -106,7 +106,7 @@ void reseltscrenn(counter &score , int round){
     Suggested user = numberread();
     Suggested computer = roundnmber();
     GameResult result = check_winner(computer, user);
-    cout<<"\n_____________________Round["<<i + 1<<"]_____________________\n";
+    cout<<"\n_____________________Round["<<i + 1<<"]___________________\n";
     cout<<"Player Choice :"<<getChoiceName(user)<<endl;
     cout<<"computer Choice :"<<getChoiceName(computer)<<endl;
     if (result == WINNER)
@@ -117,7 +117,7 @@ void reseltscrenn(counter &score , int round){
     cout << "Winner: Computer\n";
     counterwiandtiandto(score, computer, user);
     colorscreen(result);
-    cout<<"\n________________________________________________________\n";
+    cout<<"\n________________________________________________\n";
     }
 }
 void printTableOfResult(int number, counter score)
@@ -125,11 +125,11 @@ void printTableOfResult(int number, counter score)
     cout<<"\t\t\t________________________________________________________\n";
     cout<<"\t\t\t\t\t+++ G a m e  O v e r +++ \n";
     cout<<"\t\t\t________________________________________________________\n";
-    cout<<"\n\t\t\t__________________________[Game Results]____________________\n";
-    cout<<"\t\t       Game Rounds        : "<<number<<endl;
-    cout<<"\t\t       Player win times   :  "<<score.playerWin <<endl;
-    cout<<"\t\t       Computer win times : "<< score.computerWin<<endl;
-    cout<<"\t\t       Draw times         : "<<score.draw<<endl;
+    cout<<"\n\t\t\t_________________________[Game Results]_________________\n";
+    cout<<"\t\t        Game Rounds        : "<<number<<endl;
+    cout<<"\t\t        Player win times   :  "<<score.playerWin <<endl;
+    cout<<"\t\t        Computer win times : "<< score.computerWin<<endl;
+    cout<<"\t\t        Draw times         : "<<score.draw<<endl;
      if (score.playerWin > score.computerWin)
         cout << "\t\t\tPlayer\n";
     else if (score.computerWin > score.playerWin)
