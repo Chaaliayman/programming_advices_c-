@@ -25,6 +25,7 @@ void printMatrix(int arr[3][3] , short ROWS, short COLS)
         }
         cout<<"\n";
     }
+    return 0;
 }
  
 
