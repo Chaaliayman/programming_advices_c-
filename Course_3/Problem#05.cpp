@@ -25,7 +25,6 @@ void printMatrix(int arr[3][3] , short ROWS, short COLS)
         }
         cout<<"\n";
     }
-    return 0;
 }
  
 
@@ -38,4 +37,5 @@ int main()
     cout << "The follwing matrix 3x3 is random : \n";
 
     printMatrix(arr,3,3);
+    return 0;
 }
