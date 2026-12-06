@@ -70,4 +70,5 @@ int main()
         cout<<"\nNO: Both matrix  are NOT Typical";
 
     }
+    return 0;
 }
