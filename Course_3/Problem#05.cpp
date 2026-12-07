@@ -37,4 +37,5 @@ int main()
     cout << "The follwing matrix 3x3 is random : \n";
 
     printMatrix(arr,3,3);
+    return 0;
 }
