@@ -26,5 +26,6 @@ int main()
 {
     string str = readstring();
     cout<<"your string wrords are :"<<endl;
-   cout<< count_words(str);
+    cout<< count_words(str);
+    return 0;
 }
