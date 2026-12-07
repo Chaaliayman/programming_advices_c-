@@ -30,4 +30,5 @@ int main()
 {
     string str = readstring();
     cout<<"Number of vowels is "<<counter_vowels(str);
+    return 0;
 }
