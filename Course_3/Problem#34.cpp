@@ -29,4 +29,5 @@ int main()
     string str = readstring();
     cout<<"your string wrords are :"<<endl;
     printf_Newline_string(str);
+    return 0;
 }

@@ -27,4 +27,5 @@ int main ()
 {
     string str = readstring();
     cout<<"letter count "<<count_small_latters(str);
+    return 0;
 }

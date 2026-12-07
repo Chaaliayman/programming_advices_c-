@@ -18,4 +18,5 @@ int main()
     cout<<"Please enter you are string :";
     getline(cin,str);
     printffirst(str);
+    returm 0;
 }
