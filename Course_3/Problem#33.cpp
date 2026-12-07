@@ -31,4 +31,5 @@ int main()
     string str = readstring();
     cout<<"Number of vowels is ";
     printf_vowels(str);
+    return 0;
 }
