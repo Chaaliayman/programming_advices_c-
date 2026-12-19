@@ -39,4 +39,5 @@ int main()
     {
         cout<<S3<<endl;   
     }
+    return 0;
 }
