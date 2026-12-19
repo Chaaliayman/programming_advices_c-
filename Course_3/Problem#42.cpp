@@ -19,4 +19,5 @@ int main()
     string str = "AYMAN CHAALI , I'S";
     cout<<str<<endl;
     cout<<RemovePunctuations(str);
+    return 0;
 }
