@@ -1,17 +1,15 @@
 #include <iostream>
-#include "ft_memcpy.h"
+#include "StringTrimming.h"
 
 using namespace std;
-using namespace My_memcpy;
+using namespace StringTrimming;
 int main()
 {
-    char src[] = "Salam Maroc";
-    char dest[20];
-
-    ft_memcpy(dest, src, 5);
-    dest[5] = '\0';
-    cout << "Resultat: "<< dest << endl;
-    cout << "src : " << src << endl;
+   string s1 = "    HI I'M AYMAN CHAALI     ";
+     cout<<s1;
+    cout<<"\ntime left :"<<timeleft(s1);
+    cout<<"\ntime Right :"<<timeRight(s1);
+    cout<<"\ntime :"<<time(s1);
 
     return 0;
 }
