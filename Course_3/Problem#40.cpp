@@ -18,4 +18,5 @@ int main()
     string str = "AYMAN CHAALI jordan jordan nice country ";
     cout<<str<<endl;
     cout<<ReplaceWordInsideStrin(str,"jordan","MARAKCH");
+    return 0;
 }
