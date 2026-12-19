@@ -35,4 +35,5 @@ int main()
     vector <string> str ={"AYMAN","CHAALI","SOU","programming_advices_","Wasssim","vector","1337"};
     cout<<"vector after join :"<<joinstring(str,"-",5)<<endl;
     cout<<endl<<joinstring(str,".");
+    return 0;
 }
