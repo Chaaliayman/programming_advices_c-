@@ -73,8 +73,7 @@ string ReplaceWordInStringUsingSpliting(string String, string StringToReplace, s
 int main()
 {
     string s1 = "i'm ayman chaali I'm ";
- cout<<ReplaceWordInStringUsingSpliting(s1,"i'm","USA")<<endl;
-
+    cout<<ReplaceWordInStringUsingSpliting(s1,"i'm","USA")<<endl;
     cout<<endl<<ReplaceWordInStringUsingSpliting(s1,"i'm","USA",false);
-
+    return 0;
 }
