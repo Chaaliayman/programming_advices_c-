@@ -214,6 +214,5 @@ int main() {
 	string AccountNumber = ReadClientAccountNumber();
 
 	UpdateClientData(NameFile, vClient, AccountNumber);
-
-	system("pause>0");
+    return 0;
 }
