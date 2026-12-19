@@ -21,4 +21,5 @@ int main()
 {
     vector <string> str ={"AYMAN","CHAALI","SOU"};
     cout<<joinstring(str,"-");
+    return 0;
 }
