@@ -31,4 +31,5 @@ int main()
     cout<<"\ntime left :"<<timeleft(s1);
     cout<<"\ntime Right :"<<timeRight(s1);
     cout<<"\ntime :"<<time(s1);
+    return 0;
 }
