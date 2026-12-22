@@ -1,15 +1,17 @@
 #include <iostream>
-#include "StringTrimming.h"
+#include <cstdlib>
+#include <cstring>
+#include "My_strcat.h"
 
 using namespace std;
-using namespace StringTrimming;
+using namespace str_cat;
 int main()
 {
-   string s1 = "    HI I'M AYMAN CHAALI     ";
-     cout<<s1;
-    cout<<"\ntime left :"<<timeleft(s1);
-    cout<<"\ntime Right :"<<timeRight(s1);
-    cout<<"\ntime :"<<time(s1);
+    char s1[] = "ayman ";
+    char s2[] = "ayman ";
 
+    char *s = Mystrcat(s1,s2);
+    cout<<s;
+    free(s);
     return 0;
 }
