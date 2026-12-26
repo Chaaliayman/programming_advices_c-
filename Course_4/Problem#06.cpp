@@ -37,4 +37,5 @@ int main()
     int year =  readyear();
     int month = readmonth();
     cout<<"number of Days in Month ["<<month<<"]"<<" is "<< NumberofDaysinaAmonth(month ,year) ;
+    return 0;
 }
