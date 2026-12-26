@@ -33,6 +33,7 @@ short NumberofDayinmonth(short  month,short year)
     int days[12] = {31,28,31,30,31,30,31,31,30,31,30,31};
     return (month == 2)?(isleapYear(year)?29:28):days[month - 1];
 }
+
 string monthshortname(short MonthNumber)
 {
     string Months[12] = {"Jan","Feb","Mar","Apr","May","Jun"
@@ -64,6 +65,7 @@ void printMonthCalendar(short  month,short year)
 
 
 }
+
 void printCalendaryear(int year)
 {
     printf("\n_________________________________________\n");
@@ -74,6 +76,7 @@ void printCalendaryear(int year)
         printMonthCalendar(i,year);
     }
 }
+
 int readyear()
 {
     int num;
@@ -88,4 +91,5 @@ int main()
     int year =  readyear();
     printCalendaryear(year);
     system("pause>0");
+    return 0;
 }
