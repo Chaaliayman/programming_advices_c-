@@ -46,4 +46,5 @@ int main()
     cout<<"\nDate        :"<<dya<<"/"<<month<<"/"<<year<<endl;
     cout<<"Day order   :"<<Dayofweekorder(dya,month,year)<<endl;
     cout<<"Day Name    :"<<DayShortName(Dayofweekorder(dya,month,year));
+    return 0;
 }
