@@ -86,4 +86,5 @@ int main()
     int year =  readyear();
     printMonthCalendar(month,year);
     system("pause>0");
+    return 0;
 }
