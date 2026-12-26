@@ -22,6 +22,6 @@ int main()
     }
     else{
         cout<<"Not Leap year";
-
     }
+    return 0;
 }
