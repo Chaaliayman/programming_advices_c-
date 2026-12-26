@@ -8,7 +8,6 @@ bool isleapYear(short num)
     return (num % 4 == 0 && num % 100 != 0) || (num % 400 == 0);
 }
 
-
 short NumberofDayinmonth(short  month,short year)
 {
     if(month < 1 || month > 12)
@@ -46,8 +45,6 @@ int readMonth()
     return num;
 }
 
-
-
 int readyear()
 {
     int num;
@@ -65,4 +62,5 @@ int main()
     cout<<"\nNumber of Days From the The begining of the year is "<<
     NumberOfDayFromTheBeginingofTheYear(Day,Month,year);
     system("pause>0");
+    return 0;
 }
