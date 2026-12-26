@@ -78,8 +78,9 @@ void printf_result()
     cout<<"Number of <seconds in year ["<<month<<"] is "<<secondss_leap()<<"\n";
 
 }
+
 int main()
 {
     printf_result();
-    
+    return 0;   
 }
