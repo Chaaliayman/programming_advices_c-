@@ -8,11 +8,11 @@ struct sDate
     short Month;
     short Year;
 };
+
 bool isleapYear(short num)
 {
     return (num % 4 == 0 && num % 100 != 0) || (num % 400 == 0);
 }
-
 
 short NumberofDayinmonth(short  month,short year)
 {
@@ -33,6 +33,7 @@ short NumberOfDayFromTheBeginingofTheYear(short Day, short month , short year)
     } 
     return totalDays;
 }
+
 sDate DataaddDays(int Days , sDate Date)
 {
     int RemainingDays = Days + NumberOfDayFromTheBeginingofTheYear(Date.Day,Date.Month,Date.Year);
@@ -59,6 +60,7 @@ sDate DataaddDays(int Days , sDate Date)
     }
     return Date;
 } 
+
 int readDay()
 {
     int num;
@@ -66,7 +68,6 @@ int readDay()
     cin>>num;
     return num;
 }
-
 
 int readMonth()
 {
@@ -76,8 +77,6 @@ int readMonth()
     return num;
 }
 
-
-
 int readyear()
 {
     int num;
@@ -85,8 +84,6 @@ int readyear()
     cin>>num;
     return num;
 }
-
- 
 
 sDate ReadFullData ()
 {
@@ -112,5 +109,5 @@ int main()
     Date = DataaddDays(Days,Date);
     cout<<"\nDate after adding ["<<Days<<"] Days is ";
     cout<<Date.Day<<"/"<<Date.Month<<"/"<<Date.Year;
-    system("pause>0");
+    return 0;
 }
