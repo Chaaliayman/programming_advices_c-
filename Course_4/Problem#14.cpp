@@ -8,11 +8,11 @@ struct sDate
     short Month;
     short Year;
 };
+
 bool isleapYear(short num)
 {
     return (num % 4 == 0 && num % 100 != 0) || (num % 400 == 0);
 }
-
 
 short NumberofDayinmonth(short  month,short year)
 {
@@ -33,6 +33,7 @@ short NumberOfDayFromTheBeginingofTheYear(short Day, short month , short year)
     } 
     return totalDays;
 }
+
 bool IsDate1AfterDate2(sDate Date1, sDate Date2)
 {
     if(Date1.Year == Date2.Year) 
@@ -47,6 +48,7 @@ bool IsDate1AfterDate2(sDate Date1, sDate Date2)
 
     return false;
 }
+
 int readDay()
 {
     int num;
@@ -54,7 +56,6 @@ int readDay()
     cin>>num;
     return num;
 }
-
 
 int readMonth()
 {
@@ -64,8 +65,6 @@ int readMonth()
     return num;
 }
 
-
-
 int readyear()
 {
     int num;
@@ -73,8 +72,6 @@ int readyear()
     cin>>num;
     return num;
 }
-
- 
 
 sDate ReadFullData ()
 {
@@ -97,5 +94,5 @@ int main()
     {
         cout<<"\nNo, Date1 is Not Equal Than Date2";
     }
-    system("pause>0");
+    return 0;
 }
