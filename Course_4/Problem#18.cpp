@@ -135,4 +135,5 @@ int main()
 
     cout<<"\nYour age is  "
     <<GetDifferenceInDays(Date1,Date2,true)<<"Day(s)";
+    return 0;
 }
