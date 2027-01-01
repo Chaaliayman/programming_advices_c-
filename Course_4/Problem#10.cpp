@@ -20,12 +20,12 @@ short NumberofDayinmonth(short  month,short year)
 
 short NumberOfDayFromTheBeginingofTheYear(short Day, short month , short year)
 {
-    int totalDays = 0;
-    for(int i = 1; i < month - 1; i++)
+    int totalDays = Day;
+    for(int i = 1; i < month ; i++)
     {
         totalDays += NumberofDayinmonth(i,year);
     } 
-    return totalDays += Day;
+    return totalDays;
 }
 
 int readDay()

@@ -1,17 +1,15 @@
 #include <iostream>
 #include <cstdlib>
 #include <cstring>
-#include "My_strcat.h"
+#include "binary_to_decimal.h"
 
 using namespace std;
-using namespace str_cat;
+using namespace binarydecimal;
 int main()
 {
-    char s1[] = "ayman ";
-    char s2[] = "ayman ";
-
-    char *s = Mystrcat(s1,s2);
-    cout<<s;
-    free(s);
+    char s1[] = "10101";
+   
+    int val1 = convert(s1);
+    cout<<val1;
     return 0;
 }
