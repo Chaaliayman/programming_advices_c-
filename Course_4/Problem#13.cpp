@@ -13,7 +13,6 @@ bool isleapYear(short num)
     return (num % 4 == 0 && num % 100 != 0) || (num % 400 == 0);
 }
 
-
 short NumberofDayinmonth(short  month,short year)
 {
     if(month < 1 || month > 12)
@@ -33,6 +32,7 @@ short NumberOfDayFromTheBeginingofTheYear(short Day, short month , short year)
     } 
     return totalDays;
 }
+
 bool IsDate1AfterDate2(sDate Date1, sDate Date2)
 {
     if(Date1.Year > Date2.Year) 
@@ -55,6 +55,7 @@ bool IsDate1AfterDate2(sDate Date1, sDate Date2)
     }
     return false;
 }
+
 int readDay()
 {
     int num;
@@ -63,7 +64,6 @@ int readDay()
     return num;
 }
 
-
 int readMonth()
 {
     int num;
@@ -71,8 +71,6 @@ int readMonth()
     cin>>num;
     return num;
 }
-
-
 
 int readyear()
 {
