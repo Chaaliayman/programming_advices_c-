@@ -8,6 +8,7 @@ struct sDate
     short Month;
     short Year;
 };
+
 bool isleapYear(short num)
 {
     return (num % 4 == 0 && num % 100 != 0) || (num % 400 == 0);
@@ -23,15 +24,18 @@ short NumberofDayinmonth(short  month,short year)
     int days[12] = {31,28,31,30,31,30,31,31,30,31,30,31};
     return (month == 2)?(isleapYear(year)?29:28):days[month - 1];
 }
+
 bool ChecklastDay(sDate Data)
 {
    
     return (Data.Day == NumberofDayinmonth(Data.Month, Data.Year));
 }
+
 bool ChecklastMonth(short Month)
 {
     return (Month == 12);
 }
+
 sDate  increaseDataByoneDay(sDate Data)
 {
 
@@ -55,6 +59,7 @@ sDate  increaseDataByoneDay(sDate Data)
     }
     return Data;
 }
+
 int readDay()
 {
     int num;
@@ -62,7 +67,6 @@ int readDay()
     cin>>num;
     return num;
 }
-
 
 int readMonth()
 {
@@ -72,8 +76,6 @@ int readMonth()
     return num;
 }
 
-
-
 int readyear()
 {
     int num;
@@ -81,8 +83,6 @@ int readyear()
     cin>>num;
     return num;
 }
-
- 
 
 sDate ReadFullData ()
 {
@@ -98,5 +98,5 @@ int main()
     sDate Date1 = ReadFullData();
     Date1 = increaseDataByoneDay(Date1);
     cout<<Date1.Day<<"/"<<Date1.Month<<"/"<<Date1.Year;
-    system("pause>0");
+    return 0;
 }
