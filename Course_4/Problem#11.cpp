@@ -8,7 +8,6 @@ bool isleapYear(short num)
     return (num % 4 == 0 && num % 100 != 0) || (num % 400 == 0);
 }
 
-
 short NumberofDayinmonth(short  month,short year)
 {
     if(month < 1 || month > 12)
