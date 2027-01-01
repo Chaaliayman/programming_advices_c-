@@ -66,5 +66,5 @@ int main()
     cout<<"\nNumber of Days From the The begining of the year is "<<
     lo<<endl;
     cout<<"Date for ["<<lo<<"] is "<<Day<<"/"<<Month<<"/"<<year;
-    system("pause>0");
+    return 0;
 }
