@@ -54,6 +54,7 @@ sDate  increaseDataByoneDay(sDate Data)
     }
     return Data;
 }
+
 bool IsDate1BeforeDate2(sDate Date1, sDate Date2)
 {
     if(Date1.Year != Date2.Year)
@@ -66,6 +67,7 @@ bool IsDate1BeforeDate2(sDate Date1, sDate Date2)
     }
     return Date1.Day < Date2.Day;
 }
+
 int GetDifferenceInDays(sDate Date1, sDate Date2 , bool IncludeEndDay = false)
 {
     int Days = 0;
@@ -127,5 +129,5 @@ int main()
 
     cout<<"\nDeffrence (Include End Day ) is : "
     <<GetDifferenceInDays(Date1,Date2,true)<<"Day(s)";
-
+    return 0;
 }
